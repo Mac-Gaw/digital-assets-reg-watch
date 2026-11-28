@@ -1281,19 +1281,6 @@ window.REGWATCH_DATA = {
         "Digital money & settlement assets"
       ],
       "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-markets-bofe-consults-on-tokenised-collateral-in-central-clearing-2026-10-29",
-      "title": "BofE consults on tokenised collateral in central clearing",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48670/bofe-consults-on-tokenised-collateral-in-central-clearing",
-      "publishedAt": "2026-10-29T17:23:00.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation",
-        "Collateral"
-      ],
-      "collectionMode": "auto"
     }
   ],
   "monthlyReviews": [
