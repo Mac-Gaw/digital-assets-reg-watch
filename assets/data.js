@@ -1269,18 +1269,6 @@ window.REGWATCH_DATA = {
         "Collateral"
       ],
       "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-photonpay-raises-40m-for-stablecoin-centric-financial-os-2026-10-30",
-      "title": "PhotonPay raises $40m for stablecoin-centric financial OS",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48671/photonpay-raises-40m-for-stablecoin-centric-financial-os",
-      "publishedAt": "2026-10-30T00:01:00.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
     }
   ],
   "monthlyReviews": [
