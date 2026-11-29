@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-11-29T03:43:50.734Z",
-  "newItems": 8,
-  "prunedStoredItems": 5,
+  "scannedAt": "2026-11-29T13:19:56.582Z",
+  "newItems": 9,
+  "prunedStoredItems": 8,
   "sources": [
     {
       "source": "finextra-crypto",
@@ -31,7 +31,7 @@
       "source": "finextra-wholesale",
       "status": "ok",
       "feedItems": 46,
-      "relevantItems": 7
+      "relevantItems": 8
     },
     {
       "source": "global-custodian-feed",

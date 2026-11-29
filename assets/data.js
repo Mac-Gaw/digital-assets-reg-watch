@@ -1232,43 +1232,6 @@ window.REGWATCH_DATA = {
         "Digital assets"
       ],
       "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-regulation-goldman-sachs-joins-dlt-sec-finance-platform-2026-10-30",
-      "title": "Goldman Sachs joins DLT sec finance platform",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48675/goldman-sachs-joins-dlt-sec-finance-platform",
-      "publishedAt": "2026-10-30T10:44:00.000Z",
-      "category": "Market infrastructure",
-      "topics": [
-        "Market infrastructure"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-tokenisation-platform-assetize-secures-jersey-registration-2026-10-30",
-      "title": "Tokenisation platform Assetize secures Jersey registration",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111517/tokenisation-platform-assetize-secures-jersey-registration",
-      "publishedAt": "2026-10-30T10:21:00.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "markets-media-feed-bank-of-england-consults-on-tokenised-collateral-2026-10-30",
-      "title": "Bank of England Consults on Tokenised Collateral",
-      "source": "Markets Media",
-      "url": "https://www.marketsmedia.com/bank-of-england-consults-on-tokenised-collateral",
-      "publishedAt": "2026-10-30T08:39:31.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation",
-        "Collateral"
-      ],
-      "collectionMode": "auto"
     }
   ],
   "monthlyReviews": [
