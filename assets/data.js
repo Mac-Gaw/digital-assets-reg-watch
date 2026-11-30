@@ -111,6 +111,54 @@ window.REGWATCH_DATA = {
   ],
   "marketIntelligence": [
     {
+      "id": "finextra-crypto-deutsche-bank-wires-elliptic-blockchain-risk-monitoring-into-crypto-custody-controls-2026-11-30",
+      "title": "Deutsche Bank wires Elliptic blockchain risk monitoring into crypto custody controls",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48833/deutsche-bank-wires-elliptic-blockchain-risk-monitoring-into-crypto-custody-controls",
+      "publishedAt": "2026-11-30T14:38:00.000Z",
+      "category": "Custody",
+      "topics": [
+        "Custody"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "finextra-crypto-mica-towards-growing-bank-crypto-custody-in-the-eu-2026-11-30",
+      "title": "MICA: Towards growing bank crypto custody in the EU",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33618/mica-towards-growing-bank-crypto-custody-in-the-eu",
+      "publishedAt": "2026-11-30T13:00:45.000Z",
+      "category": "Custody",
+      "topics": [
+        "Custody"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "finextra-payments-programmable-liquidity-how-stablecoins-are-automating-modern-corporate-treasury-2026-11-30",
+      "title": "Programmable liquidity: How stablecoins are automating modern corporate treasury",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33610/programmable-liquidity-how-stablecoins-are-automating-modern-corporate-treasury",
+      "publishedAt": "2026-11-30T10:54:35.000Z",
+      "category": "Digital money & settlement assets",
+      "topics": [
+        "Digital money & settlement assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "markets-media-feed-b3-to-create-brazilian-real-stablecoin-2026-11-30",
+      "title": "B3 to Create Brazilian Real Stablecoin",
+      "source": "Markets Media",
+      "url": "https://www.marketsmedia.com/b3-to-create-brazilian-real-stablecoin",
+      "publishedAt": "2026-11-30T08:07:10.000Z",
+      "category": "Digital money & settlement assets",
+      "topics": [
+        "Digital money & settlement assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
       "id": "markets-media-feed-dtcc-tokenization-service-considers-adding-functionality-2026-11-27",
       "title": "DTCC Tokenization Service Considers Adding Functionality",
       "source": "Markets Media",
