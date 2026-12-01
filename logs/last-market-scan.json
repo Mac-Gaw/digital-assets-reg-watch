@@ -1,6 +1,6 @@
 {
-  "scannedAt": "2026-11-30T15:21:27.091Z",
-  "newItems": 13,
+  "scannedAt": "2026-12-01T06:50:19.978Z",
+  "newItems": 8,
   "prunedStoredItems": 4,
   "sources": [
     {
@@ -19,19 +19,19 @@
       "source": "finextra-payments",
       "status": "ok",
       "feedItems": 49,
-      "relevantItems": 7
+      "relevantItems": 6
     },
     {
       "source": "finextra-regulation",
       "status": "ok",
       "feedItems": 50,
-      "relevantItems": 5
+      "relevantItems": 4
     },
     {
       "source": "finextra-wholesale",
       "status": "ok",
       "feedItems": 46,
-      "relevantItems": 7
+      "relevantItems": 6
     },
     {
       "source": "global-custodian-feed",
