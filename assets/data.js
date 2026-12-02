@@ -111,6 +111,54 @@ window.REGWATCH_DATA = {
   ],
   "marketIntelligence": [
     {
+      "id": "markets-media-feed-tokenization-ai-will-disintermediate-fund-distributors-2026-12-01",
+      "title": "Tokenization, AI Will ‘Disintermediate Fund Distributors’",
+      "source": "Markets Media",
+      "url": "https://www.marketsmedia.com/tokenization-and-ai-will-disintermediate-fund-distributors",
+      "publishedAt": "2026-12-01T20:05:49.000Z",
+      "category": "Tokenisation",
+      "topics": [
+        "Tokenisation"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "finextra-crypto-uphold-buys-dlt-finance-for-european-expansion-2026-12-01",
+      "title": "Uphold buys DLT Finance for European expansion",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48839/uphold-buys-dlt-finance-for-european-expansion",
+      "publishedAt": "2026-12-01T15:38:00.000Z",
+      "category": "Market infrastructure",
+      "topics": [
+        "Market infrastructure"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "finextra-crypto-aracore-and-bloquo-explore-pix-linked-stablecoin-payments-2026-12-01",
+      "title": "Aracore and Bloquo explore Pix-linked stablecoin payments",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111815/aracore-and-bloquo-explore-pix-linked-stablecoin-payments",
+      "publishedAt": "2026-12-01T13:27:00.000Z",
+      "category": "Digital money & settlement assets",
+      "topics": [
+        "Digital money & settlement assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "finextra-regulation-bitcoin-fell-23-in-november-stablecoin-payments-didn-t-flinch-2026-12-01",
+      "title": "Bitcoin Fell 23% in November. Stablecoin Payments Didn't Flinch.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33629/bitcoin-fell-23-in-november-stablecoin-payments-didnt-flinch",
+      "publishedAt": "2026-12-01T10:09:51.000Z",
+      "category": "Digital money & settlement assets",
+      "topics": [
+        "Digital money & settlement assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
       "id": "finextra-crypto-deutsche-bank-wires-elliptic-blockchain-risk-monitoring-into-crypto-custody-controls-2026-11-30",
       "title": "Deutsche Bank wires Elliptic blockchain risk monitoring into crypto custody controls",
       "source": "Finextra",
