@@ -1,13 +1,13 @@
 {
-  "scannedAt": "2026-12-02T04:24:46.773Z",
-  "newItems": 12,
-  "prunedStoredItems": 0,
+  "scannedAt": "2026-12-03T04:57:35.429Z",
+  "newItems": 14,
+  "prunedStoredItems": 2,
   "sources": [
     {
       "source": "finextra-crypto",
       "status": "ok",
       "feedItems": 45,
-      "relevantItems": 26
+      "relevantItems": 24
     },
     {
       "source": "finextra-markets",
@@ -18,20 +18,20 @@
     {
       "source": "finextra-payments",
       "status": "ok",
-      "feedItems": 48,
+      "feedItems": 47,
       "relevantItems": 4
     },
     {
       "source": "finextra-regulation",
       "status": "ok",
-      "feedItems": 50,
-      "relevantItems": 7
+      "feedItems": 49,
+      "relevantItems": 5
     },
     {
       "source": "finextra-wholesale",
       "status": "ok",
-      "feedItems": 47,
-      "relevantItems": 5
+      "feedItems": 46,
+      "relevantItems": 4
     },
     {
       "source": "global-custodian-feed",
@@ -49,13 +49,13 @@
       "source": "securities-finance-times",
       "status": "ok",
       "feedItems": 10,
-      "relevantItems": 0
+      "relevantItems": 1
     },
     {
       "source": "markets-media-feed",
       "status": "ok",
       "feedItems": 10,
-      "relevantItems": 1
+      "relevantItems": 3
     }
   ]
 }
