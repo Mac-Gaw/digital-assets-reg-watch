@@ -1,11 +1,12 @@
 {
-  "scannedAt": "2026-12-02T11:47:38.460Z",
+  "scannedAt": "2026-12-03T08:06:24.845Z",
   "newItems": 0,
   "sources": [
     {
       "source": "finextra-events",
-      "status": "error",
-      "message": "HTTP 403"
+      "status": "ok",
+      "feedItems": 9,
+      "relevantItems": 2
     }
   ]
 }
