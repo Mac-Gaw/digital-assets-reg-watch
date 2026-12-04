@@ -111,6 +111,18 @@ window.REGWATCH_DATA = {
   ],
   "marketIntelligence": [
     {
+      "id": "finextra-crypto-onyze-and-csc-group-team-on-digital-assets-in-luxembourg-2026-12-04",
+      "title": "Onyze and CSC Group team on digital assets in Luxembourg",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111867/onyze-and-csc-group-team-on-digital-assets-in-luxembourg",
+      "publishedAt": "2026-12-04T13:22:00.000Z",
+      "category": "Digital assets",
+      "topics": [
+        "Digital assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
       "id": "finextra-crypto-stripe-launches-managed-stablecoin-card-programme-2026-12-03",
       "title": "Stripe launches managed stablecoin card programme",
       "source": "Finextra",
@@ -1265,18 +1277,6 @@ window.REGWATCH_DATA = {
       "category": "Digital assets",
       "topics": [
         "Digital assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-komainu-completes-two-way-digital-asset-transfers-for-first-abu-dhabi-bank-2026-11-04",
-      "title": "Komainu completes two-way digital asset transfers for First Abu Dhabi Bank",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111571/komainu-completes-two-way-digital-asset-transfers-for-first-abu-dhabi-bank",
-      "publishedAt": "2026-11-04T13:21:00.000Z",
-      "category": "Custody",
-      "topics": [
-        "Custody"
       ],
       "collectionMode": "auto"
     }
