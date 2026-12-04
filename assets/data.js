@@ -111,6 +111,78 @@ window.REGWATCH_DATA = {
   ],
   "marketIntelligence": [
     {
+      "id": "finextra-crypto-stripe-launches-managed-stablecoin-card-programme-2026-12-03",
+      "title": "Stripe launches managed stablecoin card programme",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48851/stripe-launches-managed-stablecoin-card-programme",
+      "publishedAt": "2026-12-03T15:25:00.000Z",
+      "category": "Digital money & settlement assets",
+      "topics": [
+        "Digital money & settlement assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "finextra-crypto-triple-a-and-openpayd-connect-stablecoin-payments-with-local-currency-rails-across-uk-and-europe-2026-12-03",
+      "title": "Triple-A and OpenPayd connect stablecoin payments with local currency rails across UK and Europe",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111850/triple-a-and-openpayd-connect-stablecoin-payments-with-local-currency-rails-across-uk-and-europe",
+      "publishedAt": "2026-12-03T13:43:00.000Z",
+      "category": "Digital money & settlement assets",
+      "topics": [
+        "Digital money & settlement assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "finextra-crypto-tatra-banka-picks-tangany-for-crypto-custody-2026-12-03",
+      "title": "Tatra banka picks Tangany for crypto custody",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111848/tatra-banka-picks-tangany-for-crypto-custody",
+      "publishedAt": "2026-12-03T13:40:00.000Z",
+      "category": "Custody",
+      "topics": [
+        "Custody"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "markets-media-feed-shift-to-tokenized-treasury-trading-in-years-not-decades-2026-12-03",
+      "title": "Shift to Tokenized Treasury Trading in Years, Not Decades",
+      "source": "Markets Media",
+      "url": "https://www.marketsmedia.com/shift-to-tokenized-treasury-trading-to-take-years-rather-than-decades",
+      "publishedAt": "2026-12-03T12:00:10.000Z",
+      "category": "Tokenisation",
+      "topics": [
+        "Tokenisation"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "markets-media-feed-finra-approves-alpaca-to-custody-clear-digital-assets-2026-12-03",
+      "title": "FINRA Approves Alpaca to Custody, Clear Digital Assets",
+      "source": "Markets Media",
+      "url": "https://www.marketsmedia.com/alpaca-secures-finra-approval-to-custody-clear-digital-assets",
+      "publishedAt": "2026-12-03T08:13:03.000Z",
+      "category": "Tokenisation",
+      "topics": [
+        "Tokenisation"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "markets-media-feed-hkex-completes-tokenised-carbon-credit-pilot-2026-12-03",
+      "title": "HKEX Completes Tokenised Carbon Credit Pilot",
+      "source": "Markets Media",
+      "url": "https://www.marketsmedia.com/hkex-completes-tokenised-carbon-credit-pilot",
+      "publishedAt": "2026-12-03T08:01:03.000Z",
+      "category": "Tokenisation",
+      "topics": [
+        "Tokenisation"
+      ],
+      "collectionMode": "auto"
+    },
+    {
       "id": "finextra-markets-hkex-completes-tokenised-carbon-credit-pilot-2026-12-02",
       "title": "HKEX completes tokenised carbon credit pilot",
       "source": "Finextra",
@@ -1205,103 +1277,6 @@ window.REGWATCH_DATA = {
       "category": "Custody",
       "topics": [
         "Custody"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-rwas-need-more-than-tokenization-to-function-in-defi-2026-11-03",
-      "title": "RWAs Need More Than Tokenization to Function in DeFi",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33389/rwas-need-more-than-tokenization-to-function-in-defi",
-      "publishedAt": "2026-11-03T21:13:11.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-regulation-cross-river-and-offchain-bring-native-tokenisation-to-lending-infrastructure-2026-11-03",
-      "title": "Cross River and Offchain bring native tokenisation to lending infrastructure",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111560/cross-river-and-offchain-bring-native-tokenisation-to-lending-infrastructure",
-      "publishedAt": "2026-11-03T15:56:00.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-onepay-introduces-stablecoin-deposits-powered-by-stripe-2026-11-03",
-      "title": "OnePay introduces stablecoin deposits powered by Stripe",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111557/onepay-introduces-stablecoin-deposits-powered-by-stripe",
-      "publishedAt": "2026-11-03T15:18:00.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-safirum-launches-swiss-franc-stablecoin-2026-11-03",
-      "title": "Safirum launches Swiss franc stablecoin",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111550/safirum-launches-swiss-franc-stablecoin",
-      "publishedAt": "2026-11-03T13:29:00.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "markets-media-feed-standard-chartered-launches-tokenised-deposits-in-hong-kong-2026-11-03",
-      "title": "Standard Chartered Launches Tokenised Deposits in Hong Kong",
-      "source": "Markets Media",
-      "url": "https://www.marketsmedia.com/standard-chartered-launches-tokenised-deposits-in-hong-kong",
-      "publishedAt": "2026-11-03T12:26:58.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation",
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-komainu-completes-two-way-digital-asset-transfers-for-first-abu-dhabi-bank-2026-11-03",
-      "title": "Komainu completes two-way digital asset transfers for First Abu Dhabi Bank",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111542/komainu-completes-two-way-digital-asset-transfers-for-first-abu-dhabi-bank",
-      "publishedAt": "2026-11-03T11:32:00.000Z",
-      "category": "Custody",
-      "topics": [
-        "Custody"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "asset-servicing-times-komainu-and-first-abu-dhabi-bank-complete-two-way-digital-asset-transfers-2026-11-03",
-      "title": "Komainu and First Abu Dhabi Bank complete two-way digital asset transfers",
-      "source": "Asset Servicing Times",
-      "url": "https://www.assetservicingtimes.com/assetservicesnews/digitalassetsarticle.php?article_id=18520",
-      "publishedAt": "2026-11-03T10:40:32.000Z",
-      "category": "Custody",
-      "topics": [
-        "Custody"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "securities-finance-times-societe-generale-completes-tokenised-us-treasury-transaction-on-canton-2026-11-03",
-      "title": "Societe Generale completes tokenised US Treasury transaction on Canton",
-      "source": "Securities Finance Times",
-      "url": "https://www.securitiesfinancetimes.com/securitieslendingnews/industryarticle.php?article_id=229119",
-      "publishedAt": "2026-11-03T09:29:39.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
       ],
       "collectionMode": "auto"
     }
