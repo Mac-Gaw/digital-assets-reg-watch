@@ -1132,41 +1132,5 @@
       "Digital money & settlement assets"
     ],
     "collectionMode": "auto"
-  },
-  {
-    "id": "finextra-markets-broadridge-brings-proxy-voting-to-dinari-s-dshares-tokenised-us-equities-2026-11-05",
-    "title": "Broadridge brings proxy voting to Dinari's dShares tokenised US equities",
-    "source": "Finextra",
-    "url": "https://www.finextra.com/pressarticle/111590/broadridge-brings-proxy-voting-to-dinaris-dshares-tokenised-us-equities",
-    "publishedAt": "2026-11-05T13:30:00.000Z",
-    "category": "Tokenisation",
-    "topics": [
-      "Tokenisation"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "finextra-crypto-aracore-and-dozn-partner-to-bridge-korean-financial-infrastructure-and-global-stablecoin-settlem-2026-11-05",
-    "title": "Aracore and Dozn partner to bridge Korean financial infrastructure and global stablecoin settlement",
-    "source": "Finextra",
-    "url": "https://www.finextra.com/pressarticle/111584/aracore-and-dozn-partner-to-bridge-korean-financial-infrastructure-and-global-stablecoin-settlement",
-    "publishedAt": "2026-11-05T13:12:00.000Z",
-    "category": "Digital money & settlement assets",
-    "topics": [
-      "Digital money & settlement assets"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "markets-media-feed-amundi-unveils-tokenised-access-to-a-flagship-index-fund-2026-11-05",
-    "title": "Amundi Unveils Tokenised Access to a Flagship Index Fund",
-    "source": "Markets Media",
-    "url": "https://www.marketsmedia.com/amundi-unveils-tokenised-access-to-a-flagship-index-fund",
-    "publishedAt": "2026-11-05T12:16:51.000Z",
-    "category": "Tokenisation",
-    "topics": [
-      "Tokenisation"
-    ],
-    "collectionMode": "auto"
   }
 ]
