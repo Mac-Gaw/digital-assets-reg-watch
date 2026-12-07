@@ -1,5 +1,126 @@
 [
   {
+    "id": "asset-servicing-times-clearstream-and-euroclear-to-develop-european-digital-asset-network-2026-12-07",
+    "title": "Clearstream and Euroclear to develop European digital asset network",
+    "source": "Asset Servicing Times",
+    "url": "https://www.assetservicingtimes.com/assetservicesnews/digitalassetsarticle.php?article_id=18622",
+    "publishedAt": "2026-12-07T14:56:53.000Z",
+    "category": "Institutional adoption",
+    "topics": [
+      "Institutional adoption"
+    ],
+    "collectionMode": "auto"
+  },
+  {
+    "id": "finextra-crypto-banks-invest-in-pan-european-settlement-platform-for-tokenised-assets-2026-12-07",
+    "title": "Banks invest in pan-European settlement platform for tokenised assets",
+    "source": "Finextra",
+    "url": "https://www.finextra.com/newsarticle/48864/banks-invest-in-pan-european-settlement-platform-for-tokenised-assets",
+    "publishedAt": "2026-12-07T14:51:00.000Z",
+    "category": "Tokenisation",
+    "topics": [
+      "Tokenisation"
+    ],
+    "collectionMode": "auto"
+  },
+  {
+    "id": "finextra-crypto-lloyds-launches-private-digital-asset-wallet-for-corporate-clients-2026-12-07",
+    "title": "Lloyds launches private digital asset wallet for corporate clients",
+    "source": "Finextra",
+    "url": "https://www.finextra.com/newsarticle/48863/lloyds-launches-private-digital-asset-wallet-for-corporate-clients",
+    "publishedAt": "2026-12-07T14:38:00.000Z",
+    "category": "Tokenisation",
+    "topics": [
+      "Tokenisation",
+      "Digital money & settlement assets"
+    ],
+    "collectionMode": "auto"
+  },
+  {
+    "id": "finextra-crypto-uk-sets-2028-target-for-tokenised-market-rules-2026-12-07",
+    "title": "UK sets 2028 target for tokenised market rules",
+    "source": "Finextra",
+    "url": "https://www.finextra.com/newsarticle/48862/uk-sets-2028-target-for-tokenised-market-rules",
+    "publishedAt": "2026-12-07T13:58:00.000Z",
+    "category": "Tokenisation",
+    "topics": [
+      "Tokenisation"
+    ],
+    "collectionMode": "auto"
+  },
+  {
+    "id": "finextra-crypto-treasurup-and-hercle-bring-stablecoin-payments-into-european-business-banking-2026-12-07",
+    "title": "TreasurUp and Hercle bring stablecoin payments into European business banking",
+    "source": "Finextra",
+    "url": "https://www.finextra.com/pressarticle/111875/treasurup-and-hercle-bring-stablecoin-payments-into-european-business-banking",
+    "publishedAt": "2026-12-07T13:25:00.000Z",
+    "category": "Digital money & settlement assets",
+    "topics": [
+      "Digital money & settlement assets"
+    ],
+    "collectionMode": "auto"
+  },
+  {
+    "id": "finextra-crypto-continuum-partners-velocity-for-24-7-stablecoin-settlement-2026-12-07",
+    "title": "Continuum partners Velocity for 24/7 stablecoin settlement",
+    "source": "Finextra",
+    "url": "https://www.finextra.com/pressarticle/111872/continuum-partners-velocity-for-247-stablecoin-settlement",
+    "publishedAt": "2026-12-07T13:15:00.000Z",
+    "category": "Digital money & settlement assets",
+    "topics": [
+      "Digital money & settlement assets"
+    ],
+    "collectionMode": "auto"
+  },
+  {
+    "id": "finextra-crypto-apex-group-and-bank-frick-join-forces-to-streamline-traditional-and-digital-asset-fund-services-2026-12-07",
+    "title": "Apex Group and Bank Frick join forces to streamline traditional and digital asset fund services",
+    "source": "Finextra",
+    "url": "https://www.finextra.com/pressarticle/111870/apex-group-and-bank-frick-join-forces-to-streamline-traditional-and-digital-asset-fund-services",
+    "publishedAt": "2026-12-07T13:11:00.000Z",
+    "category": "Digital assets",
+    "topics": [
+      "Digital assets"
+    ],
+    "collectionMode": "auto"
+  },
+  {
+    "id": "markets-media-feed-euroclear-clearstream-to-develop-digital-assets-network-2026-12-07",
+    "title": "Euroclear, Clearstream to Develop Digital Assets Network",
+    "source": "Markets Media",
+    "url": "https://www.marketsmedia.com/euroclear-clearstream-to-develop-european-network-for-digital-assets",
+    "publishedAt": "2026-12-07T11:55:46.000Z",
+    "category": "Tokenisation",
+    "topics": [
+      "Tokenisation"
+    ],
+    "collectionMode": "auto"
+  },
+  {
+    "id": "securities-finance-times-fca-and-boe-to-transform-uk-wholesale-markets-through-tokenisation-2026-12-07",
+    "title": "FCA and BoE to transform UK wholesale markets through tokenisation",
+    "source": "Securities Finance Times",
+    "url": "https://www.securitiesfinancetimes.com/securitieslendingnews/industryarticle.php?article_id=229204",
+    "publishedAt": "2026-12-07T10:15:05.000Z",
+    "category": "Tokenisation",
+    "topics": [
+      "Tokenisation"
+    ],
+    "collectionMode": "auto"
+  },
+  {
+    "id": "markets-media-feed-u-k-sets-path-to-change-wholesale-markets-via-tokenisation-2026-12-07",
+    "title": "U.K. Sets Path to Change Wholesale Markets via Tokenisation",
+    "source": "Markets Media",
+    "url": "https://www.marketsmedia.com/u-k-sets-out-path-to-transform-wholesale-markets-through-tokenisation",
+    "publishedAt": "2026-12-07T09:36:28.000Z",
+    "category": "Tokenisation",
+    "topics": [
+      "Tokenisation"
+    ],
+    "collectionMode": "auto"
+  },
+  {
     "id": "finextra-crypto-thunes-to-buy-januar-for-cross-border-stablecoin-and-fiat-interoperability-2026-12-04",
     "title": "Thunes to buy Januar for cross-border stablecoin and fiat interoperability",
     "source": "Finextra",
@@ -1091,18 +1212,6 @@
     "source": "Finextra",
     "url": "https://www.finextra.com/newsarticle/48728/pnc-launches-stablecoin-payments-for-corporate-clients",
     "publishedAt": "2026-11-10T00:01:00.000Z",
-    "category": "Digital money & settlement assets",
-    "topics": [
-      "Digital money & settlement assets"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "finextra-crypto-wirex-and-aurora-target-fragmentation-in-stablecoin-payments-2026-11-09",
-    "title": "Wirex and Aurora target fragmentation in stablecoin payments",
-    "source": "Finextra",
-    "url": "https://www.finextra.com/pressarticle/111615/wirex-and-aurora-target-fragmentation-in-stablecoin-payments",
-    "publishedAt": "2026-11-09T13:25:00.000Z",
     "category": "Digital money & settlement assets",
     "topics": [
       "Digital money & settlement assets"
