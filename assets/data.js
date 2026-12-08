@@ -111,6 +111,68 @@ window.REGWATCH_DATA = {
   ],
   "marketIntelligence": [
     {
+      "id": "finextra-crypto-dcs-and-onestore-to-launch-stablecoin-payments-2026-12-08",
+      "title": "DCS and ONEstore to launch stablecoin payments",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111882/dcs-and-onestore-to-launch-stablecoin-payments",
+      "publishedAt": "2026-12-08T13:16:00.000Z",
+      "category": "Digital money & settlement assets",
+      "topics": [
+        "Digital money & settlement assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "asset-servicing-times-bny-added-as-zerohash-digital-asset-sub-custodian-2026-12-08",
+      "title": "BNY added as zerohash digital asset sub-custodian",
+      "source": "Asset Servicing Times",
+      "url": "https://www.assetservicingtimes.com/assetservicesnews/custodyarticle.php?article_id=18631",
+      "publishedAt": "2026-12-08T12:21:51.000Z",
+      "category": "Tokenisation",
+      "topics": [
+        "Tokenisation",
+        "Digital money & settlement assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "markets-media-feed-ice-futures-u-s-files-to-accept-stablecoin-as-collateral-2026-12-08",
+      "title": "ICE Futures U.S Files to Accept Stablecoin as Collateral",
+      "source": "Markets Media",
+      "url": "https://www.marketsmedia.com/ice-futures-u-s-files-to-accept-stablecoin-as-collateral",
+      "publishedAt": "2026-12-08T08:51:35.000Z",
+      "category": "Digital money & settlement assets",
+      "topics": [
+        "Digital money & settlement assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "markets-media-feed-lch-advances-tokenised-collateral-2026-12-08",
+      "title": "LCH Advances Tokenised Collateral",
+      "source": "Markets Media",
+      "url": "https://www.marketsmedia.com/lch-advances-tokenised-collateral",
+      "publishedAt": "2026-12-08T08:25:31.000Z",
+      "category": "Tokenisation",
+      "topics": [
+        "Tokenisation",
+        "Collateral"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "finextra-crypto-digital-asset-clearing-house-cleartoken-wins-bofe-authorisation-2026-12-08",
+      "title": "Digital asset clearing house ClearToken wins BofE authorisation",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48868/digital-asset-clearing-house-cleartoken-wins-bofe-authorisation",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "category": "Digital assets",
+      "topics": [
+        "Digital assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
       "id": "finextra-crypto-lch-completes-tokenised-collateral-pilots-2026-12-07",
       "title": "LCH completes tokenised collateral pilots",
       "source": "Finextra",
@@ -1268,66 +1330,6 @@ window.REGWATCH_DATA = {
       "category": "Tokenisation",
       "topics": [
         "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "asset-servicing-times-tokenised-dax-40-now-available-on-360x-2026-11-11",
-      "title": "Tokenised DAX 40 now available on 360x",
-      "source": "Asset Servicing Times",
-      "url": "https://www.assetservicingtimes.com/assetservicesnews/digitalassetsarticle.php?article_id=18544",
-      "publishedAt": "2026-11-11T11:33:15.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "markets-media-feed-standard-chartered-24x-expand-digital-assets-prime-brokerage-2026-11-11",
-      "title": "Standard Chartered, 24X Expand Digital Assets Prime Brokerage",
-      "source": "Markets Media",
-      "url": "https://www.marketsmedia.com/standard-chartered-expands-digital-assets-prime-brokerage-with-24x",
-      "publishedAt": "2026-11-11T09:40:26.000Z",
-      "category": "Market structure",
-      "topics": [
-        "Market structure"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "markets-media-feed-kimber-digital-securities-becomes-registered-broker-dealer-2026-11-11",
-      "title": "Kimber Digital Securities Becomes Registered Broker-Dealer",
-      "source": "Markets Media",
-      "url": "https://www.marketsmedia.com/kimber-digital-securities-becomes-registered-broker-dealer",
-      "publishedAt": "2026-11-11T08:49:23.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-banking-giants-commit-270m-to-stablecoin-venture-bloomberg-2026-11-10",
-      "title": "Banking giants commit $270m to stablecoin venture - Bloomberg",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48738/banking-giants-commit-270m-to-stablecoin-venture---bloomberg",
-      "publishedAt": "2026-11-10T18:46:00.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-bottomline-brings-usdc-stablecoin-payments-into-platform-2026-11-10",
-      "title": "Bottomline brings USDC stablecoin payments into platform",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111632/bottomline-brings-usdc-stablecoin-payments-into-platform",
-      "publishedAt": "2026-11-10T13:32:00.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
       ],
       "collectionMode": "auto"
     }
