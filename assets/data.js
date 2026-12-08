@@ -111,6 +111,32 @@ window.REGWATCH_DATA = {
   ],
   "marketIntelligence": [
     {
+      "id": "finextra-crypto-lch-completes-tokenised-collateral-pilots-2026-12-07",
+      "title": "LCH completes tokenised collateral pilots",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111879/lch-completes-tokenised-collateral-pilots",
+      "publishedAt": "2026-12-07T17:56:00.000Z",
+      "category": "Tokenisation",
+      "topics": [
+        "Tokenisation",
+        "Collateral"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "securities-finance-times-lch-completes-tokenised-collateral-pilots-2026-12-07",
+      "title": "LCH completes tokenised collateral pilots",
+      "source": "Securities Finance Times",
+      "url": "https://www.securitiesfinancetimes.com/securitieslendingnews/technologyarticle.php?article_id=229206",
+      "publishedAt": "2026-12-07T15:29:47.000Z",
+      "category": "Tokenisation",
+      "topics": [
+        "Tokenisation",
+        "Collateral"
+      ],
+      "collectionMode": "auto"
+    },
+    {
       "id": "asset-servicing-times-clearstream-and-euroclear-to-develop-european-digital-asset-network-2026-12-07",
       "title": "Clearstream and Euroclear to develop European digital asset network",
       "source": "Asset Servicing Times",
@@ -1299,30 +1325,6 @@ window.REGWATCH_DATA = {
       "source": "Finextra",
       "url": "https://www.finextra.com/pressarticle/111632/bottomline-brings-usdc-stablecoin-payments-into-platform",
       "publishedAt": "2026-11-10T13:32:00.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-gtn-appoints-former-gemini-and-kraken-executive-mark-jennings-as-global-head-of-digital-assets-2026-11-10",
-      "title": "GTN appoints former Gemini and Kraken executive Mark Jennings as global head of digital assets",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111621/gtn-appoints-former-gemini-and-kraken-executive-mark-jennings-as-global-head-of-digital-assets",
-      "publishedAt": "2026-11-10T09:00:00.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-pnc-launches-stablecoin-payments-for-corporate-clients-2026-11-10",
-      "title": "PNC launches stablecoin payments for corporate clients",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48728/pnc-launches-stablecoin-payments-for-corporate-clients",
-      "publishedAt": "2026-11-10T00:01:00.000Z",
       "category": "Digital money & settlement assets",
       "topics": [
         "Digital money & settlement assets"
