@@ -1,37 +1,32 @@
 {
-  "scannedAt": "2026-12-09T02:33:52.645Z",
-  "newItems": 13,
+  "scannedAt": "2026-12-09T16:33:28.958Z",
+  "newItems": 4,
   "prunedStoredItems": 0,
   "sources": [
     {
       "source": "finextra-crypto",
-      "status": "ok",
-      "feedItems": 45,
-      "relevantItems": 24
+      "status": "error",
+      "message": "HTTP 403"
     },
     {
       "source": "finextra-markets",
-      "status": "ok",
-      "feedItems": 43,
-      "relevantItems": 9
+      "status": "error",
+      "message": "HTTP 403"
     },
     {
       "source": "finextra-payments",
-      "status": "ok",
-      "feedItems": 47,
-      "relevantItems": 5
+      "status": "error",
+      "message": "HTTP 403"
     },
     {
       "source": "finextra-regulation",
-      "status": "ok",
-      "feedItems": 48,
-      "relevantItems": 7
+      "status": "error",
+      "message": "HTTP 403"
     },
     {
       "source": "finextra-wholesale",
-      "status": "ok",
-      "feedItems": 46,
-      "relevantItems": 5
+      "status": "error",
+      "message": "HTTP 403"
     },
     {
       "source": "global-custodian-feed",
@@ -43,19 +38,19 @@
       "source": "asset-servicing-times",
       "status": "ok",
       "feedItems": 10,
-      "relevantItems": 1
+      "relevantItems": 0
     },
     {
       "source": "securities-finance-times",
       "status": "ok",
       "feedItems": 10,
-      "relevantItems": 2
+      "relevantItems": 1
     },
     {
       "source": "markets-media-feed",
       "status": "ok",
       "feedItems": 10,
-      "relevantItems": 6
+      "relevantItems": 4
     }
   ]
 }

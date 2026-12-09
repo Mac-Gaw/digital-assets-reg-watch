@@ -1,5 +1,17 @@
 [
   {
+    "id": "markets-media-feed-cboe-ondo-finance-to-explore-access-to-tokenized-securities-2026-12-09",
+    "title": "Cboe, Ondo Finance to Explore Access to Tokenized Securities",
+    "source": "Markets Media",
+    "url": "https://www.marketsmedia.com/cboe-ondo-finance-to-explore-global-access-to-tokenized-securities",
+    "publishedAt": "2026-12-09T12:11:36.000Z",
+    "category": "Tokenisation",
+    "topics": [
+      "Tokenisation"
+    ],
+    "collectionMode": "auto"
+  },
+  {
     "id": "finextra-markets-euroclear-and-lch-pilot-out-of-hours-collatoral-mobility-through-tokenisation-2026-12-08",
     "title": "Euroclear and LCH pilot out-of-hours collatoral mobility through tokenisation",
     "source": "Finextra",
@@ -1208,18 +1220,6 @@
     "category": "Tokenisation",
     "topics": [
       "Tokenisation"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "markets-media-feed-okxice-tsv-to-list-70-digital-assets-2026-11-12",
-    "title": "OKXICE TSV to List 70+ Digital Assets",
-    "source": "Markets Media",
-    "url": "https://www.marketsmedia.com/okxice-tsv-to-list-70-digital-assets",
-    "publishedAt": "2026-11-12T09:21:48.000Z",
-    "category": "Market structure",
-    "topics": [
-      "Market structure"
     ],
     "collectionMode": "auto"
   }
