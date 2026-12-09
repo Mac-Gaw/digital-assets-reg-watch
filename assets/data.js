@@ -111,6 +111,31 @@ window.REGWATCH_DATA = {
   ],
   "marketIntelligence": [
     {
+      "id": "finextra-markets-euroclear-and-lch-pilot-out-of-hours-collatoral-mobility-through-tokenisation-2026-12-08",
+      "title": "Euroclear and LCH pilot out-of-hours collatoral mobility through tokenisation",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111903/euroclear-and-lch-pilot-out-of-hours-collatoral-mobility-through-tokenisation",
+      "publishedAt": "2026-12-08T20:49:00.000Z",
+      "category": "Tokenisation",
+      "topics": [
+        "Tokenisation",
+        "Collateral"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "finextra-crypto-blindpay-adds-visa-and-mastercard-card-payments-for-stablecoin-funding-2026-12-08",
+      "title": "BlindPay adds Visa and Mastercard card payments for stablecoin funding",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111897/blindpay-adds-visa-and-mastercard-card-payments-for-stablecoin-funding",
+      "publishedAt": "2026-12-08T15:24:00.000Z",
+      "category": "Digital money & settlement assets",
+      "topics": [
+        "Digital money & settlement assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
       "id": "finextra-crypto-dcs-and-onestore-to-launch-stablecoin-payments-2026-12-08",
       "title": "DCS and ONEstore to launch stablecoin payments",
       "source": "Finextra",
@@ -1306,30 +1331,6 @@ window.REGWATCH_DATA = {
       "category": "Market structure",
       "topics": [
         "Market structure"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-regulation-beyond-digitization-how-tokenization-is-unlocking-liquidity-in-trade-finance-receivables-2026-11-12",
-      "title": "Beyond Digitization: How Tokenization Is Unlocking Liquidity in Trade Finance Receivables",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33449/beyond-digitization-how-tokenization-is-unlocking-liquidity-in-trade-finance-receivables",
-      "publishedAt": "2026-11-12T09:18:05.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "markets-media-feed-eu-seeks-members-for-european-tokenisation-standards-group-2026-11-12",
-      "title": "EU Seeks Members for European Tokenisation Standards Group",
-      "source": "Markets Media",
-      "url": "https://www.marketsmedia.com/eu-seeks-members-for-the-european-tokenisation-standards-group",
-      "publishedAt": "2026-11-12T08:26:48.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
       ],
       "collectionMode": "auto"
     }
