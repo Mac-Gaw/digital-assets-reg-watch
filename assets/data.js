@@ -111,6 +111,30 @@ window.REGWATCH_DATA = {
   ],
   "marketIntelligence": [
     {
+      "id": "finextra-crypto-clearstream-and-euroclear-prep-european-network-for-digital-assets-2026-12-09",
+      "title": "Clearstream and Euroclear prep European network for digital assets",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111918/clearstream-and-euroclear-prep-european-network-for-digital-assets",
+      "publishedAt": "2026-12-09T18:22:00.000Z",
+      "category": "Tokenisation",
+      "topics": [
+        "Tokenisation"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "finextra-crypto-anchorage-digital-to-issue-adi-foundation-stablecoin-2026-12-09",
+      "title": "Anchorage Digital to issue ADI Foundation stablecoin",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111916/anchorage-digital-to-issue-adi-foundation-stablecoin",
+      "publishedAt": "2026-12-09T15:45:00.000Z",
+      "category": "Digital money & settlement assets",
+      "topics": [
+        "Digital money & settlement assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
       "id": "markets-media-feed-cboe-ondo-finance-to-explore-access-to-tokenized-securities-2026-12-09",
       "title": "Cboe, Ondo Finance to Explore Access to Tokenized Securities",
       "source": "Markets Media",
@@ -1306,31 +1330,6 @@ window.REGWATCH_DATA = {
       "category": "Digital money & settlement assets",
       "topics": [
         "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-apex-group-joins-hedera-council-to-advance-institutional-digital-assets-2026-11-12",
-      "title": "Apex Group joins Hedera Council to advance institutional digital assets",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111649/apex-group-joins-hedera-council-to-advance-institutional-digital-assets",
-      "publishedAt": "2026-11-12T13:10:00.000Z",
-      "category": "Market infrastructure",
-      "topics": [
-        "Market infrastructure",
-        "Institutional adoption"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "securities-finance-times-cnb-issues-first-tokenised-bond-2026-11-12",
-      "title": "CNB issues first tokenised bond",
-      "source": "Securities Finance Times",
-      "url": "https://www.securitiesfinancetimes.com/securitieslendingnews/industryarticle.php?article_id=229143",
-      "publishedAt": "2026-11-12T11:45:15.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
       ],
       "collectionMode": "auto"
     }
