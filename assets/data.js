@@ -111,6 +111,102 @@ window.REGWATCH_DATA = {
   ],
   "marketIntelligence": [
     {
+      "id": "markets-media-feed-lseg-casts-net-over-digital-assets-2026-12-10",
+      "title": "LSEG Casts Net Over Digital Assets",
+      "source": "Markets Media",
+      "url": "https://www.marketsmedia.com/lseg-casts-net-over-digital-assets",
+      "publishedAt": "2026-12-10T17:27:17.000Z",
+      "category": "Tokenisation",
+      "topics": [
+        "Tokenisation"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "markets-media-feed-nasdaq-to-launch-issuer-centric-venue-for-tokenized-equities-2026-12-10",
+      "title": "Nasdaq to Launch Issuer-Centric Venue for Tokenized Equities",
+      "source": "Markets Media",
+      "url": "https://www.marketsmedia.com/nasdaq-to-launch-issuer-centric-venue-for-tokenized-equities",
+      "publishedAt": "2026-12-10T14:24:53.000Z",
+      "category": "Tokenisation",
+      "topics": [
+        "Tokenisation"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "finextra-markets-nasdaq-to-launch-issuer-centric-venue-for-tokenised-equities-2026-12-10",
+      "title": "Nasdaq to launch issuer-centric venue for tokenised equities",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111935/nasdaq-to-launch-issuer-centric-venue-for-tokenised-equities",
+      "publishedAt": "2026-12-10T14:06:00.000Z",
+      "category": "Tokenisation",
+      "topics": [
+        "Tokenisation"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "finextra-crypto-quidax-becomes-nigeria-s-first-fully-registered-digital-assets-exchange-2026-12-10",
+      "title": "Quidax becomes Nigeria's first fully registered digital assets exchange",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111923/quidax-becomes-nigerias-first-fully-registered-digital-assets-exchange",
+      "publishedAt": "2026-12-10T13:15:00.000Z",
+      "category": "Digital assets",
+      "topics": [
+        "Digital assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "finextra-regulation-five-regulatory-milestones-shaping-uk-digital-asset-and-collateral-settlement-in-2027-2026-12-10",
+      "title": "Five Regulatory Milestones Shaping UK Digital Asset and Collateral Settlement in 2027",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33721/five-regulatory-milestones-shaping-uk-digital-asset-and-collateral-settlement-in-2027",
+      "publishedAt": "2026-12-10T11:37:17.000Z",
+      "category": "Regulation",
+      "topics": [
+        "Regulation"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "securities-finance-times-hqla-x-settles-first-securities-lending-transaction-on-canton-network-2026-12-10",
+      "title": "HQLA x settles first securities lending transaction on Canton Network",
+      "source": "Securities Finance Times",
+      "url": "https://www.securitiesfinancetimes.com/securitieslendingnews/technologyarticle.php?article_id=229216",
+      "publishedAt": "2026-12-10T09:24:29.000Z",
+      "category": "Institutional adoption",
+      "topics": [
+        "Institutional adoption"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "markets-media-feed-chainlink-brings-s-and-038-p-and-8217-s-stablecoin-assessments-to-canton-2026-12-10",
+      "title": "Chainlink Brings S&#038;P&#8217;s Stablecoin Assessments to Canton",
+      "source": "Markets Media",
+      "url": "https://www.marketsmedia.com/chainlink-brings-sps-stablecoin-assessments-to-canton-network",
+      "publishedAt": "2026-12-10T08:29:08.000Z",
+      "category": "Digital money & settlement assets",
+      "topics": [
+        "Digital money & settlement assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "markets-media-feed-adx-lists-its-first-digital-asset-etfs-2026-12-10",
+      "title": "ADX Lists its First Digital Asset ETFs",
+      "source": "Markets Media",
+      "url": "https://www.marketsmedia.com/adx-lists-its-first-digital-asset-etfs",
+      "publishedAt": "2026-12-10T08:22:15.000Z",
+      "category": "Market structure",
+      "topics": [
+        "Market structure"
+      ],
+      "collectionMode": "auto"
+    },
+    {
       "id": "finextra-crypto-clearstream-and-euroclear-prep-european-network-for-digital-assets-2026-12-09",
       "title": "Clearstream and Euroclear prep European network for digital assets",
       "source": "Finextra",
@@ -1233,103 +1329,6 @@ window.REGWATCH_DATA = {
       "category": "Tokenisation",
       "topics": [
         "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "markets-media-feed-deutsche-b-rse-offers-24-7-tokenized-dax-40-shares-trading-2026-11-13",
-      "title": "Deutsche Börse Offers 24/7 Tokenized DAX 40 Shares Trading",
-      "source": "Markets Media",
-      "url": "https://www.marketsmedia.com/deutsche-borse-offers-24-7-trading-for-tokenized-dax-40-equities",
-      "publishedAt": "2026-11-13T08:01:24.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-visa-and-anchorage-digital-bring-western-union-stablecoin-to-settlement-network-2026-11-13",
-      "title": "Visa and Anchorage Digital bring Western Union stablecoin to settlement network",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48752/visa-and-anchorage-digital-bring-western-union-stablecoin-to-settlement-network",
-      "publishedAt": "2026-11-13T00:01:00.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "asset-servicing-times-dtcc-plans-solana-integration-for-tokenised-securities-service-2026-11-12",
-      "title": "DTCC plans Solana integration for tokenised securities service",
-      "source": "Asset Servicing Times",
-      "url": "https://www.assetservicingtimes.com/assetservicesnews/digitalassetsarticle.php?article_id=18551",
-      "publishedAt": "2026-11-12T16:39:15.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "securities-finance-times-dtcc-plans-solana-integration-for-tokenised-securities-service-2026-11-12",
-      "title": "DTCC plans Solana integration for tokenised securities service",
-      "source": "Securities Finance Times",
-      "url": "https://www.securitiesfinancetimes.com/securitieslendingnews/industryarticle.php?article_id=229144",
-      "publishedAt": "2026-11-12T16:23:57.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-baas-bank-griffin-raises-and-163-20m-to-add-cards-and-stablecoin-capabilities-2026-11-12",
-      "title": "BaaS bank Griffin raises &#163;20m to add cards and stablecoin capabilities",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48746/baas-bank-griffin-raises-20m-to-add-cards-and-stablecoin-capabilities",
-      "publishedAt": "2026-11-12T14:41:00.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-markets-dtcc-tokenisation-service-to-connect-with-solana-2026-11-12",
-      "title": "DTCC tokenisation service to connect with Solana",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111656/dtcc-tokenisation-service-to-connect-with-solana",
-      "publishedAt": "2026-11-12T13:29:00.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation",
-        "Market infrastructure"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-sparkasse-bank-malta-launches-digital-asset-trading-services-2026-11-12",
-      "title": "Sparkasse Bank Malta launches digital asset trading services",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111653/sparkasse-bank-malta-launches-digital-asset-trading-services",
-      "publishedAt": "2026-11-12T13:18:00.000Z",
-      "category": "Digital assets",
-      "topics": [
-        "Digital assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-dcs-decard-partners-visa-on-stablecoin-lined-cards-2026-11-12",
-      "title": "DCS DeCard partners Visa on stablecoin-lined cards",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111651/dcs-decard-partners-visa-on-stablecoin-lined-cards",
-      "publishedAt": "2026-11-12T13:14:00.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
       ],
       "collectionMode": "auto"
     }
