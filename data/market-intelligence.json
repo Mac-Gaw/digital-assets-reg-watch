@@ -1,5 +1,29 @@
 [
   {
+    "id": "finextra-payments-stablecoins-in-2027-five-things-the-payments-industry-should-be-watching-2026-12-11",
+    "title": "Stablecoins in 2027, Five things the Payments Industry Should be Watching",
+    "source": "Finextra",
+    "url": "https://www.finextra.com/blogposting/33736/stablecoins-in-2027-five-things-the-payments-industry-should-be-watching",
+    "publishedAt": "2026-12-11T15:43:26.000Z",
+    "category": "Digital money & settlement assets",
+    "topics": [
+      "Digital money & settlement assets"
+    ],
+    "collectionMode": "auto"
+  },
+  {
+    "id": "finextra-crypto-mesh-buys-aurex-to-connect-stablecoins-and-pix-in-brazil-2026-12-11",
+    "title": "Mesh buys Aurex to connect stablecoins and Pix in Brazil",
+    "source": "Finextra",
+    "url": "https://www.finextra.com/newsarticle/48888/mesh-buys-aurex-to-connect-stablecoins-and-pix-in-brazil",
+    "publishedAt": "2026-12-11T14:18:00.000Z",
+    "category": "Digital money & settlement assets",
+    "topics": [
+      "Digital money & settlement assets"
+    ],
+    "collectionMode": "auto"
+  },
+  {
     "id": "markets-media-feed-lseg-casts-net-over-digital-assets-2026-12-10",
     "title": "LSEG Casts Net Over Digital Assets",
     "source": "Markets Media",
@@ -1194,30 +1218,6 @@
     "category": "Institutional adoption",
     "topics": [
       "Institutional adoption"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "finextra-crypto-should-a-fintech-build-or-buy-stablecoin-payment-infrastructure-2026-11-15",
-    "title": "Should a fintech build or buy stablecoin payment infrastructure?",
-    "source": "Finextra",
-    "url": "https://www.finextra.com/blogposting/33474/should-a-fintech-build-or-buy-stablecoin-payment-infrastructure",
-    "publishedAt": "2026-11-15T14:16:50.000Z",
-    "category": "Digital money & settlement assets",
-    "topics": [
-      "Digital money & settlement assets"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "markets-media-feed-dtcc-tokenization-service-to-connect-with-solana-2026-11-13",
-    "title": "DTCC Tokenization Service to Connect with Solana",
-    "source": "Markets Media",
-    "url": "https://www.marketsmedia.com/dtcc-tokenization-service-to-connect-with-solana",
-    "publishedAt": "2026-11-13T08:08:25.000Z",
-    "category": "Tokenisation",
-    "topics": [
-      "Tokenisation"
     ],
     "collectionMode": "auto"
   }
