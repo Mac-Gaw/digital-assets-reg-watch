@@ -111,6 +111,18 @@ window.REGWATCH_DATA = {
   ],
   "marketIntelligence": [
     {
+      "id": "finextra-crypto-tokenisation-built-the-prospectus-and-skipped-the-aftermarket-2026-12-14",
+      "title": "Tokenisation built the prospectus and skipped the aftermarket",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33758/tokenisation-built-the-prospectus-and-skipped-the-aftermarket",
+      "publishedAt": "2026-12-14T09:42:51.000Z",
+      "category": "Tokenisation",
+      "topics": [
+        "Tokenisation"
+      ],
+      "collectionMode": "auto"
+    },
+    {
       "id": "finextra-payments-stablecoins-in-2027-five-things-the-payments-industry-should-be-watching-2026-12-11",
       "title": "Stablecoins in 2027, Five things the Payments Industry Should be Watching",
       "source": "Finextra",
@@ -1317,18 +1329,6 @@ window.REGWATCH_DATA = {
       "category": "Tokenisation",
       "topics": [
         "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-hkex-to-accept-cbdc-payments-for-derivatives-after-hours-trading-2026-11-16",
-      "title": "HKEX to accept CBDC payments for derivatives after-hours trading",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48760/hkex-to-accept-cbdc-payments-for-derivatives-after-hours-trading",
-      "publishedAt": "2026-11-16T00:01:00.000Z",
-      "category": "Institutional adoption",
-      "topics": [
-        "Institutional adoption"
       ],
       "collectionMode": "auto"
     }
