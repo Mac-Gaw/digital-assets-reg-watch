@@ -1,5 +1,41 @@
 [
   {
+    "id": "markets-media-feed-wisdomtree-gets-1st-no-action-letter-for-tokenized-etf-shares-2026-12-15",
+    "title": "WisdomTree Gets 1st No-Action Letter for Tokenized ETF Shares",
+    "source": "Markets Media",
+    "url": "https://www.marketsmedia.com/sec-grants-wisdomtree-first-no-action-letter-for-tokenized-etf-shares",
+    "publishedAt": "2026-12-15T16:16:16.000Z",
+    "category": "Tokenisation",
+    "topics": [
+      "Tokenisation"
+    ],
+    "collectionMode": "auto"
+  },
+  {
+    "id": "finextra-markets-broadridge-and-superstate-collaborate-on-tokenised-securities-2026-12-15",
+    "title": "Broadridge and Superstate collaborate on tokenised securities",
+    "source": "Finextra",
+    "url": "https://www.finextra.com/pressarticle/111971/broadridge-and-superstate-collaborate-on-tokenised-securities",
+    "publishedAt": "2026-12-15T14:19:00.000Z",
+    "category": "Tokenisation",
+    "topics": [
+      "Tokenisation"
+    ],
+    "collectionMode": "auto"
+  },
+  {
+    "id": "markets-media-feed-fcm-accepts-tokenized-margin-on-lynq-to-support-24-7-trading-2026-12-15",
+    "title": "FCM Accepts Tokenized Margin on Lynq to Support 24/7 Trading",
+    "source": "Markets Media",
+    "url": "https://www.marketsmedia.com/fcm-accepts-tokenized-treasury-fund-shares-on-lynq-to-support-24-7-trading",
+    "publishedAt": "2026-12-15T09:28:40.000Z",
+    "category": "Tokenisation",
+    "topics": [
+      "Tokenisation"
+    ],
+    "collectionMode": "auto"
+  },
+  {
     "id": "finextra-crypto-tokenisation-built-the-prospectus-and-skipped-the-aftermarket-2026-12-14",
     "title": "Tokenisation built the prospectus and skipped the aftermarket",
     "source": "Finextra",
@@ -1180,44 +1216,6 @@
       "Tokenisation",
       "Digital money & settlement assets",
       "Institutional adoption"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "finextra-crypto-hkma-and-swift-explore-tokenised-deposits-for-cross-border-payments-2026-11-16",
-    "title": "HKMA and Swift explore tokenised deposits for cross-border payments",
-    "source": "Finextra",
-    "url": "https://www.finextra.com/pressarticle/111677/hkma-and-swift-explore-tokenised-deposits-for-cross-border-payments",
-    "publishedAt": "2026-11-16T15:13:00.000Z",
-    "category": "Tokenisation",
-    "topics": [
-      "Tokenisation",
-      "Digital money & settlement assets"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "finextra-wholesale-hsbc-expands-tokenised-deposit-service-to-ireland-and-the-netherlands-2026-11-16",
-    "title": "HSBC expands tokenised deposit service to Ireland and the Netherlands",
-    "source": "Finextra",
-    "url": "https://www.finextra.com/pressarticle/111673/hsbc-expands-tokenised-deposit-service-to-ireland-and-the-netherlands",
-    "publishedAt": "2026-11-16T13:12:00.000Z",
-    "category": "Tokenisation",
-    "topics": [
-      "Tokenisation",
-      "Digital money & settlement assets"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "finextra-crypto-monument-becomes-first-uk-bank-to-offer-tokenised-retail-deposits-2026-11-16",
-    "title": "Monument becomes first UK bank to offer tokenised retail deposits",
-    "source": "Finextra",
-    "url": "https://www.finextra.com/newsarticle/48761/monument-becomes-first-uk-bank-to-offer-tokenised-retail-deposits",
-    "publishedAt": "2026-11-16T12:07:00.000Z",
-    "category": "Tokenisation",
-    "topics": [
-      "Tokenisation"
     ],
     "collectionMode": "auto"
   }
