@@ -1,6 +1,6 @@
 {
-  "scannedAt": "2026-12-15T16:45:04.886Z",
-  "newItems": 12,
+  "scannedAt": "2026-12-16T08:01:17.732Z",
+  "newItems": 9,
   "prunedStoredItems": 0,
   "sources": [
     {
@@ -13,7 +13,7 @@
       "source": "finextra-markets",
       "status": "ok",
       "feedItems": 43,
-      "relevantItems": 9
+      "relevantItems": 8
     },
     {
       "source": "finextra-payments",
