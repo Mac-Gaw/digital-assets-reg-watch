@@ -1,5 +1,29 @@
 [
   {
+    "id": "finextra-crypto-jeeves-launches-commercial-stablecoin-cards-across-10-countries-with-bridge-2026-12-16",
+    "title": "Jeeves launches commercial stablecoin cards across 10 countries with Bridge",
+    "source": "Finextra",
+    "url": "https://www.finextra.com/pressarticle/111986/jeeves-launches-commercial-stablecoin-cards-across-10-countries-with-bridge",
+    "publishedAt": "2026-12-16T13:58:00.000Z",
+    "category": "Digital money & settlement assets",
+    "topics": [
+      "Digital money & settlement assets"
+    ],
+    "collectionMode": "auto"
+  },
+  {
+    "id": "markets-media-feed-banque-de-france-euroclear-debut-tokenised-commercial-paper-2026-12-16",
+    "title": "Banque de France, Euroclear Debut Tokenised Commercial Paper",
+    "source": "Markets Media",
+    "url": "https://www.marketsmedia.com/banque-de-france-euroclear-launch-tokenised-commercial-paper",
+    "publishedAt": "2026-12-16T09:09:09.000Z",
+    "category": "Tokenisation",
+    "topics": [
+      "Tokenisation"
+    ],
+    "collectionMode": "auto"
+  },
+  {
     "id": "markets-media-feed-wisdomtree-gets-1st-no-action-letter-for-tokenized-etf-shares-2026-12-15",
     "title": "WisdomTree Gets 1st No-Action Letter for Tokenized ETF Shares",
     "source": "Markets Media",
@@ -1189,33 +1213,6 @@
     "topics": [
       "Tokenisation",
       "Market infrastructure"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "securities-finance-times-talos-marex-and-broadridge-to-support-dtcc-tokenization-service-2026-11-17",
-    "title": "Talos, Marex, and Broadridge to support DTCC Tokenization Service",
-    "source": "Securities Finance Times",
-    "url": "https://www.securitiesfinancetimes.com/securitieslendingnews/industryarticle.php?article_id=229151",
-    "publishedAt": "2026-11-17T11:11:32.000Z",
-    "category": "Tokenisation",
-    "topics": [
-      "Tokenisation",
-      "Market infrastructure"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "finextra-crypto-dbs-and-kinexys-by-jp-morgan-launch-24-7-tokenised-deposit-transfers-2026-11-16",
-    "title": "DBS and Kinexys by JP Morgan launch 24/7 tokenised deposit transfers",
-    "source": "Finextra",
-    "url": "https://www.finextra.com/pressarticle/111679/dbs-and-kinexys-by-jp-morgan-launch-247-tokenised-deposit-transfers",
-    "publishedAt": "2026-11-16T18:28:00.000Z",
-    "category": "Tokenisation",
-    "topics": [
-      "Tokenisation",
-      "Digital money & settlement assets",
-      "Institutional adoption"
     ],
     "collectionMode": "auto"
   }
