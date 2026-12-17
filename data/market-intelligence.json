@@ -1,5 +1,17 @@
 [
   {
+    "id": "finextra-crypto-paystand-unlocks-commercial-stablecoin-adoption-across-b2b-payment-network-2026-12-17",
+    "title": "Paystand unlocks commercial stablecoin adoption across B2B payment network",
+    "source": "Finextra",
+    "url": "https://www.finextra.com/pressarticle/112000/paystand-unlocks-commercial-stablecoin-adoption-across-b2b-payment-network",
+    "publishedAt": "2026-12-17T13:27:00.000Z",
+    "category": "Digital money & settlement assets",
+    "topics": [
+      "Digital money & settlement assets"
+    ],
+    "collectionMode": "auto"
+  },
+  {
     "id": "finextra-crypto-jeeves-launches-commercial-stablecoin-cards-across-10-countries-with-bridge-2026-12-16",
     "title": "Jeeves launches commercial stablecoin cards across 10 countries with Bridge",
     "source": "Finextra",
@@ -1200,19 +1212,6 @@
     "category": "Custody",
     "topics": [
       "Custody"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "asset-servicing-times-talos-marex-and-broadridge-to-support-dtcc-tokenization-service-2026-11-17",
-    "title": "Talos, Marex, and Broadridge to support DTCC Tokenization Service",
-    "source": "Asset Servicing Times",
-    "url": "https://www.assetservicingtimes.com/assetservicesnews/digitalassetsarticle.php?article_id=18564",
-    "publishedAt": "2026-11-17T11:23:08.000Z",
-    "category": "Tokenisation",
-    "topics": [
-      "Tokenisation",
-      "Market infrastructure"
     ],
     "collectionMode": "auto"
   }
