@@ -111,6 +111,30 @@ window.REGWATCH_DATA = {
   ],
   "marketIntelligence": [
     {
+      "id": "finextra-crypto-us-bank-completes-first-stablecoin-enabled-fund-subscription-2026-12-17",
+      "title": "US Bank completes first stablecoin-enabled fund subscription",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/112003/us-bank-completes-first-stablecoin-enabled-fund-subscription",
+      "publishedAt": "2026-12-17T18:22:00.000Z",
+      "category": "Digital money & settlement assets",
+      "topics": [
+        "Digital money & settlement assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "finextra-crypto-robinhood-files-for-occ-national-trust-bank-charter-in-crypto-custody-move-2026-12-17",
+      "title": "Robinhood files for OCC national trust bank charter in crypto custody move",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48911/robinhood-files-for-occ-national-trust-bank-charter-in-crypto-custody-move",
+      "publishedAt": "2026-12-17T14:21:00.000Z",
+      "category": "Custody",
+      "topics": [
+        "Custody"
+      ],
+      "collectionMode": "auto"
+    },
+    {
       "id": "finextra-crypto-paystand-unlocks-commercial-stablecoin-adoption-across-b2b-payment-network-2026-12-17",
       "title": "Paystand unlocks commercial stablecoin adoption across B2B payment network",
       "source": "Finextra",
@@ -1273,56 +1297,6 @@ window.REGWATCH_DATA = {
       "category": "Institutional adoption",
       "topics": [
         "Institutional adoption"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-markets-wirex-now-powers-tokenised-stocks-2026-11-17",
-      "title": "Wirex now powers tokenised stocks",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111706/wirex-now-powers-tokenised-stocks",
-      "publishedAt": "2026-11-17T18:12:00.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation",
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-markets-apex-group-and-tokeny-join-canadian-private-markets-tokenisation-pilot-2026-11-17",
-      "title": "Apex Group and Tokeny join Canadian private markets tokenisation pilot",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111705/apex-group-and-tokeny-join-canadian-private-markets-tokenisation-pilot",
-      "publishedAt": "2026-11-17T18:09:00.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "securities-finance-times-deloitte-and-sifma-publish-digital-cash-white-paper-2026-11-17",
-      "title": "Deloitte and SIFMA publish digital cash white paper",
-      "source": "Securities Finance Times",
-      "url": "https://www.securitiesfinancetimes.com/securitieslendingnews/industryarticle.php?article_id=229152",
-      "publishedAt": "2026-11-17T14:32:05.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation",
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-deutsche-bank-picks-crypto-finance-infrastructure-for-digital-asset-custody-service-2026-11-17",
-      "title": "Deutsche Bank picks Crypto Finance infrastructure for digital asset custody service",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48770/deutsche-bank-picks-crypto-finance-infrastructure-for-digital-asset-custody-service",
-      "publishedAt": "2026-11-17T14:27:00.000Z",
-      "category": "Custody",
-      "topics": [
-        "Custody"
       ],
       "collectionMode": "auto"
     }
