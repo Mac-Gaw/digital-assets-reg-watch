@@ -1,5 +1,29 @@
 [
   {
+    "id": "finextra-crypto-stablecoins-can-move-in-minutes-getting-the-money-into-your-bank-account-takes-a-day-2026-12-18",
+    "title": "Stablecoins can move in minutes. Getting the money into your bank account takes a day",
+    "source": "Finextra",
+    "url": "https://www.finextra.com/blogposting/33823/stablecoins-can-move-in-minutes-getting-the-money-into-your-bank-account-takes-a-day",
+    "publishedAt": "2026-12-18T10:00:55.000Z",
+    "category": "Digital money & settlement assets",
+    "topics": [
+      "Digital money & settlement assets"
+    ],
+    "collectionMode": "auto"
+  },
+  {
+    "id": "finextra-crypto-robinhood-s-second-charter-bid-is-about-crypto-custody-not-deposits-what-it-means-for-banks-2026-12-18",
+    "title": "Robinhood's Second Charter Bid Is About Crypto Custody, Not Deposits | What It Means for Banks",
+    "source": "Finextra",
+    "url": "https://www.finextra.com/blogposting/33818/robinhoods-second-charter-bid-is-about-crypto-custody-not-deposits--what-it-means-for-banks",
+    "publishedAt": "2026-12-18T04:51:37.000Z",
+    "category": "Custody",
+    "topics": [
+      "Custody"
+    ],
+    "collectionMode": "auto"
+  },
+  {
     "id": "finextra-crypto-us-bank-completes-first-stablecoin-enabled-fund-subscription-2026-12-17",
     "title": "US Bank completes first stablecoin-enabled fund subscription",
     "source": "Finextra",
@@ -1123,54 +1147,6 @@
     "source": "Finextra",
     "url": "https://www.finextra.com/pressarticle/111725/anchorage-digital-and-fomo-pay-bring-usd-stablecoins-to-asian-payments",
     "publishedAt": "2026-11-18T18:11:00.000Z",
-    "category": "Digital money & settlement assets",
-    "topics": [
-      "Digital money & settlement assets"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "finextra-crypto-world-bank-partners-citi-and-circle-to-test-stablecoins-for-development-payments-2026-11-18",
-    "title": "World Bank partners Citi and Circle to test stablecoins for development payments",
-    "source": "Finextra",
-    "url": "https://www.finextra.com/newsarticle/48780/world-bank-partners-citi-and-circle-to-test-stablecoins-for-development-payments",
-    "publishedAt": "2026-11-18T16:07:00.000Z",
-    "category": "Digital money & settlement assets",
-    "topics": [
-      "Digital money & settlement assets"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "finextra-regulation-betanxt-partners-with-taurus-to-bring-tokenised-securities-into-existing-workflows-2026-11-18",
-    "title": "BetaNXT partners with Taurus to bring tokenised securities into existing workflows",
-    "source": "Finextra",
-    "url": "https://www.finextra.com/pressarticle/111721/betanxt-partners-with-taurus-to-bring-tokenised-securities-into-existing-workflows",
-    "publishedAt": "2026-11-18T15:59:00.000Z",
-    "category": "Tokenisation",
-    "topics": [
-      "Tokenisation"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "finextra-payments-hyundai-card-validates-agent-powered-transaction-model-with-kinexys-by-jp-morgan-2026-11-18",
-    "title": "Hyundai Card validates agent-powered transaction model with Kinexys by JP Morgan",
-    "source": "Finextra",
-    "url": "https://www.finextra.com/pressarticle/111709/hyundai-card-validates-agent-powered-transaction-model-with-kinexys-by-jp-morgan",
-    "publishedAt": "2026-11-18T13:14:00.000Z",
-    "category": "Institutional adoption",
-    "topics": [
-      "Institutional adoption"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "finextra-crypto-how-stablecoin-linked-cards-could-change-the-future-of-everyday-payment-funding-2026-11-18",
-    "title": "How Stablecoin-Linked Cards Could Change the Future of Everyday Payment Funding",
-    "source": "Finextra",
-    "url": "https://www.finextra.com/videoarticle/3647/how-stablecoin-linked-cards-could-change-the-future-of-everyday-payment-funding",
-    "publishedAt": "2026-11-18T13:00:00.000Z",
     "category": "Digital money & settlement assets",
     "topics": [
       "Digital money & settlement assets"
