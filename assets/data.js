@@ -111,6 +111,18 @@ window.REGWATCH_DATA = {
   ],
   "marketIntelligence": [
     {
+      "id": "markets-media-feed-and-8216-huge-and-8217-advances-in-tokenized-etfs-2026-12-18",
+      "title": "&#8216;Huge&#8217; Advances in Tokenized ETFs",
+      "source": "Markets Media",
+      "url": "https://www.marketsmedia.com/huge-advances-in-tokenized-etfs",
+      "publishedAt": "2026-12-18T18:15:31.000Z",
+      "category": "Tokenisation",
+      "topics": [
+        "Tokenisation"
+      ],
+      "collectionMode": "auto"
+    },
+    {
       "id": "finextra-crypto-stablecoins-can-move-in-minutes-getting-the-money-into-your-bank-account-takes-a-day-2026-12-18",
       "title": "Stablecoins can move in minutes. Getting the money into your bank account takes a day",
       "source": "Finextra",
@@ -1249,18 +1261,6 @@ window.REGWATCH_DATA = {
       "topics": [
         "Tokenisation",
         "Institutional adoption"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-anchorage-digital-and-fomo-pay-bring-usd-stablecoins-to-asian-payments-2026-11-18",
-      "title": "Anchorage Digital and Fomo Pay bring USD stablecoins to Asian payments",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111725/anchorage-digital-and-fomo-pay-bring-usd-stablecoins-to-asian-payments",
-      "publishedAt": "2026-11-18T18:11:00.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
       ],
       "collectionMode": "auto"
     }

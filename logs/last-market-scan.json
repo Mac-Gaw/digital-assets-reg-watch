@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-18T17:41:21.400Z",
+  "scannedAt": "2026-12-18T21:55:32.114Z",
   "newItems": 16,
   "prunedStoredItems": 5,
   "sources": [
@@ -55,7 +55,7 @@
       "source": "markets-media-feed",
       "status": "ok",
       "feedItems": 10,
-      "relevantItems": 4
+      "relevantItems": 5
     }
   ]
 }
