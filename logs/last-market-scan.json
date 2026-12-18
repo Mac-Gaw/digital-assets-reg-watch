@@ -1,13 +1,13 @@
 {
-  "scannedAt": "2026-12-18T05:15:21.274Z",
-  "newItems": 13,
-  "prunedStoredItems": 2,
+  "scannedAt": "2026-12-18T11:21:14.038Z",
+  "newItems": 14,
+  "prunedStoredItems": 3,
   "sources": [
     {
       "source": "finextra-crypto",
       "status": "ok",
       "feedItems": 45,
-      "relevantItems": 21
+      "relevantItems": 20
     },
     {
       "source": "finextra-markets",

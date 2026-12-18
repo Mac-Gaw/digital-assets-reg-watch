@@ -1287,18 +1287,6 @@ window.REGWATCH_DATA = {
         "Digital money & settlement assets"
       ],
       "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-regulation-decentralized-liquidity-bridges-understanding-interoperability-challenges-across-cbdc-networks-2026-11-18",
-      "title": "Decentralized Liquidity Bridges: Understanding Interoperability Challenges Across CBDC Networks",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33498/decentralized-liquidity-bridges-understanding-interoperability-challenges-across-cbdc-networks",
-      "publishedAt": "2026-11-18T07:00:20.000Z",
-      "category": "Institutional adoption",
-      "topics": [
-        "Institutional adoption"
-      ],
-      "collectionMode": "auto"
     }
   ],
   "monthlyReviews": [
