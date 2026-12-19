@@ -1090,42 +1090,5 @@
       "Digital money & settlement assets"
     ],
     "collectionMode": "auto"
-  },
-  {
-    "id": "asset-servicing-times-hsbc-offers-new-tokenised-unit-class-2026-11-19",
-    "title": "HSBC offers new tokenised unit class",
-    "source": "Asset Servicing Times",
-    "url": "https://www.assetservicingtimes.com/assetservicesnews/digitalassetsarticle.php?article_id=18575",
-    "publishedAt": "2026-11-19T15:05:39.000Z",
-    "category": "Tokenisation",
-    "topics": [
-      "Tokenisation"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "finextra-crypto-pine-labs-unveils-platform-to-connect-stablecoins-and-card-payments-2026-11-19",
-    "title": "Pine Labs unveils platform to connect stablecoins and card payments",
-    "source": "Finextra",
-    "url": "https://www.finextra.com/pressarticle/111733/pine-labs-unveils-platform-to-connect-stablecoins-and-card-payments",
-    "publishedAt": "2026-11-19T13:19:00.000Z",
-    "category": "Digital money & settlement assets",
-    "topics": [
-      "Digital money & settlement assets"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "finextra-payments-straitsx-ocbc-and-standard-chartered-complete-tokenised-deposit-interoperability-poc-2026-11-19",
-    "title": "StraitsX, OCBC and Standard Chartered complete tokenised deposit interoperability PoC",
-    "source": "Finextra",
-    "url": "https://www.finextra.com/pressarticle/111731/straitsx-ocbc-and-standard-chartered-complete-tokenised-deposit-interoperability-poc",
-    "publishedAt": "2026-11-19T13:15:00.000Z",
-    "category": "Tokenisation",
-    "topics": [
-      "Tokenisation",
-      "Digital money & settlement assets"
-    ],
-    "collectionMode": "auto"
   }
 ]
