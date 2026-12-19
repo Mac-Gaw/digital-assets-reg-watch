@@ -1238,31 +1238,6 @@ window.REGWATCH_DATA = {
         "Digital money & settlement assets"
       ],
       "collectionMode": "auto"
-    },
-    {
-      "id": "markets-media-feed-world-bank-group-explores-regulated-stablecoins-2026-11-19",
-      "title": "World Bank Group Explores Regulated Stablecoins",
-      "source": "Markets Media",
-      "url": "https://www.marketsmedia.com/world-bank-group-explores-regulated-stablecoins",
-      "publishedAt": "2026-11-19T09:05:46.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "markets-media-feed-mas-issues-tokenised-bills-using-wholesale-cbdc-2026-11-19",
-      "title": "MAS Issues Tokenised Bills Using Wholesale CBDC",
-      "source": "Markets Media",
-      "url": "https://www.marketsmedia.com/mas-issues-tokenised-bills-using-wholesale-cbdc",
-      "publishedAt": "2026-11-19T08:48:03.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation",
-        "Institutional adoption"
-      ],
-      "collectionMode": "auto"
     }
   ],
   "monthlyReviews": [
