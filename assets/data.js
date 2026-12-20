@@ -1164,43 +1164,6 @@ window.REGWATCH_DATA = {
         "Tokenisation"
       ],
       "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-aqua-global-and-intellecteu-partner-to-connect-banks-existing-systems-with-digital-asset-network-2026-11-20",
-      "title": "Aqua Global and IntellectEU partner to connect banks’ existing systems with digital asset networks",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111750/aqua-global-and-intellecteu-partner-to-connect-banks-existing-systems-with-digital-asset-networks",
-      "publishedAt": "2026-11-20T13:23:00.000Z",
-      "category": "Digital assets",
-      "topics": [
-        "Digital assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-payments-maybank-executes-malaysia-s-first-tokenised-mgs-transaction-2026-11-20",
-      "title": "Maybank executes Malaysia’s first Tokenised MGS transaction",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111748/maybank-executes-malaysias-first-tokenised-mgs-transaction",
-      "publishedAt": "2026-11-20T13:18:00.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-the-end-to-end-test-for-tokenized-deposits-2026-11-20",
-      "title": "The End-to-End Test for Tokenized Deposits",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33526/the-end-to-end-test-for-tokenized-deposits",
-      "publishedAt": "2026-11-20T12:39:20.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation",
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
     }
   ],
   "monthlyReviews": [
