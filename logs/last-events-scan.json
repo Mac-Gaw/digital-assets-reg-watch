@@ -1,11 +1,11 @@
 {
-  "scannedAt": "2026-12-20T17:45:53.445Z",
+  "scannedAt": "2026-12-21T16:02:39.168Z",
   "newItems": 0,
   "sources": [
     {
       "source": "finextra-events",
       "status": "ok",
-      "feedItems": 11,
+      "feedItems": 12,
       "relevantItems": 2
     }
   ]
