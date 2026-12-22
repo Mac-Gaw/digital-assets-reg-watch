@@ -111,6 +111,18 @@ window.REGWATCH_DATA = {
   ],
   "marketIntelligence": [
     {
+      "id": "finextra-payments-moonpay-launches-moonpay-cards-offering-stablecoin-payments-2026-12-22",
+      "title": "MoonPay launches MoonPay Cards, offering stablecoin payments",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments",
+      "publishedAt": "2026-12-22T09:00:00.000Z",
+      "category": "Digital money & settlement assets",
+      "topics": [
+        "Digital money & settlement assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
       "id": "finextra-crypto-raiffeisen-bank-international-pilots-cross-border-stablecoin-payments-2026-12-21",
       "title": "Raiffeisen Bank International pilots cross-border stablecoin payments",
       "source": "Finextra",

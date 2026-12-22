@@ -70,13 +70,13 @@
     }
   },
   "marketIntelligence": {
-    "lastScan": "2026-12-22T03:53:59.890Z",
+    "lastScan": "2026-12-22T11:30:24.980Z",
     "retentionDays": 30,
     "maxItems": 100,
     "lastScanResult": {
-      "newItems": 13,
-      "storedItems": 88,
-      "prunedStoredItems": 12,
+      "newItems": 14,
+      "storedItems": 89,
+      "prunedStoredItems": 11,
       "checkedSources": 9
     }
   }
