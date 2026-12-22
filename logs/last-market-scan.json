@@ -1,6 +1,6 @@
 {
-  "scannedAt": "2026-12-22T19:16:06.470Z",
-  "newItems": 13,
+  "scannedAt": "2026-12-22T23:51:05.164Z",
+  "newItems": 12,
   "prunedStoredItems": 11,
   "sources": [
     {
@@ -55,7 +55,7 @@
       "source": "markets-media-feed",
       "status": "ok",
       "feedItems": 10,
-      "relevantItems": 3
+      "relevantItems": 2
     }
   ]
 }
