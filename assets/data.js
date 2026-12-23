@@ -111,6 +111,30 @@ window.REGWATCH_DATA = {
   ],
   "marketIntelligence": [
     {
+      "id": "finextra-crypto-south-korea-s-kakao-pay-explores-won-backed-stablecoin-with-coinbase-2026-12-23",
+      "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase",
+      "publishedAt": "2026-12-23T16:23:00.000Z",
+      "category": "Digital money & settlement assets",
+      "topics": [
+        "Digital money & settlement assets"
+      ],
+      "collectionMode": "auto"
+    },
+    {
+      "id": "markets-media-feed-rule-611-repeal-to-accelerate-tokenized-equity-trading-2026-12-23",
+      "title": "Rule 611 Repeal to Accelerate Tokenized Equity Trading",
+      "source": "Markets Media",
+      "url": "https://www.marketsmedia.com/rule-611-repeal-to-accelerate-tokenized-equity-trading",
+      "publishedAt": "2026-12-23T15:56:36.000Z",
+      "category": "Tokenisation",
+      "topics": [
+        "Tokenisation"
+      ],
+      "collectionMode": "auto"
+    },
+    {
       "id": "finextra-payments-moonpay-launches-moonpay-cards-offering-stablecoin-payments-2026-12-22",
       "title": "MoonPay launches MoonPay Cards, offering stablecoin payments",
       "source": "Finextra",
@@ -1064,79 +1088,6 @@ window.REGWATCH_DATA = {
       "category": "Tokenisation",
       "topics": [
         "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-markets-ecb-expands-acceptance-of-dlt-based-assets-as-eligible-eurosystem-collateral-2026-11-23",
-      "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111765/ecb-expands-acceptance-of-dlt-based-assets-as-eligible-eurosystem-collateral",
-      "publishedAt": "2026-11-23T18:05:00.000Z",
-      "category": "Market infrastructure",
-      "topics": [
-        "Market infrastructure"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-markets-state-street-joins-equilend-1source-dlt-platform-2026-11-23",
-      "title": "State Street joins Equilend 1Source DLT platform",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111764/state-street-joins-equilend-1source-dlt-platform",
-      "publishedAt": "2026-11-23T16:41:00.000Z",
-      "category": "Market infrastructure",
-      "topics": [
-        "Market infrastructure",
-        "Institutional adoption"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-payoneer-scores-preliminarily-occ-approval-for-stablecoin-bank-2026-11-23",
-      "title": "Payoneer scores preliminarily OCC approval for stablecoin bank",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48798/payoneer-scores-preliminarily-occ-approval-for-stablecoin-bank",
-      "publishedAt": "2026-11-23T15:39:00.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "securities-finance-times-ecb-expands-acceptance-of-dlt-based-assets-as-eurosystem-collateral-2026-11-23",
-      "title": "ECB expands acceptance of DLT-based assets as Eurosystem collateral",
-      "source": "Securities Finance Times",
-      "url": "https://www.securitiesfinancetimes.com/securitieslendingnews/industryarticle.php?article_id=229171",
-      "publishedAt": "2026-11-23T15:35:30.000Z",
-      "category": "Market infrastructure",
-      "topics": [
-        "Market infrastructure"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-stablecoin-fx-platform-codex-raises-30m-2026-11-23",
-      "title": "Stablecoin FX platform Codex raises $30m",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48797/stablecoin-fx-platform-codex-raises-30m",
-      "publishedAt": "2026-11-23T15:21:00.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "markets-media-feed-ecb-expands-acceptance-of-dlt-based-assets-as-collateral-2026-11-23",
-      "title": "ECB Expands Acceptance of DLT-Based Assets as Collateral",
-      "source": "Markets Media",
-      "url": "https://www.marketsmedia.com/ecb-expands-acceptance-of-dlt-based-assets-as-eligible-collateral",
-      "publishedAt": "2026-11-23T14:04:40.000Z",
-      "category": "Market infrastructure",
-      "topics": [
-        "Market infrastructure"
       ],
       "collectionMode": "auto"
     }

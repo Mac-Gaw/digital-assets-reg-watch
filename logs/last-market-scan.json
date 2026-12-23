@@ -1,13 +1,13 @@
 {
-  "scannedAt": "2026-12-23T13:41:40.082Z",
-  "newItems": 11,
-  "prunedStoredItems": 15,
+  "scannedAt": "2026-12-23T19:56:41.063Z",
+  "newItems": 12,
+  "prunedStoredItems": 16,
   "sources": [
     {
       "source": "finextra-crypto",
       "status": "ok",
       "feedItems": 46,
-      "relevantItems": 19
+      "relevantItems": 20
     },
     {
       "source": "finextra-markets",
@@ -19,13 +19,13 @@
       "source": "finextra-payments",
       "status": "ok",
       "feedItems": 49,
-      "relevantItems": 5
+      "relevantItems": 6
     },
     {
       "source": "finextra-regulation",
       "status": "ok",
       "feedItems": 51,
-      "relevantItems": 6
+      "relevantItems": 7
     },
     {
       "source": "finextra-wholesale",
