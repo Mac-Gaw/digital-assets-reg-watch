@@ -1028,54 +1028,5 @@
       "Market infrastructure"
     ],
     "collectionMode": "auto"
-  },
-  {
-    "id": "finextra-crypto-straitsx-and-ocbc-pilot-cross-border-stablecoin-payments-into-business-bank-accounts-2026-11-23",
-    "title": "StraitsX and OCBC pilot cross-border stablecoin payments into business bank accounts",
-    "source": "Finextra",
-    "url": "https://www.finextra.com/pressarticle/111758/straitsx-and-ocbc-pilot-cross-border-stablecoin-payments-into-business-bank-accounts",
-    "publishedAt": "2026-11-23T13:09:00.000Z",
-    "category": "Digital money & settlement assets",
-    "topics": [
-      "Digital money & settlement assets"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "finextra-crypto-how-to-build-a-tokenized-reit-platform-with-multi-chain-support-and-defi-integration-2026-11-23",
-    "title": "How to Build a Tokenized REIT Platform with Multi-Chain Support and DeFi Integration",
-    "source": "Finextra",
-    "url": "https://www.finextra.com/blogposting/33545/how-to-build-a-tokenized-reit-platform-with-multi-chain-support-and-defi-integration",
-    "publishedAt": "2026-11-23T10:13:18.000Z",
-    "category": "Tokenisation",
-    "topics": [
-      "Tokenisation"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "markets-media-feed-hsbc-redcoin-expands-into-wealth-with-tokenised-fund-access-2026-11-23",
-    "title": "HSBC RedCoin Expands into Wealth with Tokenised Fund Access",
-    "source": "Markets Media",
-    "url": "https://www.marketsmedia.com/hsbc-redcoin-expands-into-wealth-with-tokenised-fund-access",
-    "publishedAt": "2026-11-23T08:41:41.000Z",
-    "category": "Tokenisation",
-    "topics": [
-      "Tokenisation",
-      "Digital money & settlement assets"
-    ],
-    "collectionMode": "auto"
-  },
-  {
-    "id": "markets-media-feed-iosco-publishes-2026-monitoring-report-on-tokenization-2026-11-23",
-    "title": "IOSCO Publishes 2026 Monitoring Report on Tokenization",
-    "source": "Markets Media",
-    "url": "https://www.marketsmedia.com/iosco-publishes-2026-monitoring-report-on-tokenization",
-    "publishedAt": "2026-11-23T08:29:44.000Z",
-    "category": "Tokenisation",
-    "topics": [
-      "Tokenisation"
-    ],
-    "collectionMode": "auto"
   }
 ]
