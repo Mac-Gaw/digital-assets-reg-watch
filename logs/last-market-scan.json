@@ -1,32 +1,37 @@
 {
-  "scannedAt": "2026-12-24T00:17:23.565Z",
-  "newItems": 0,
-  "prunedStoredItems": 0,
+  "scannedAt": "2026-12-24T06:14:08.391Z",
+  "newItems": 10,
+  "prunedStoredItems": 10,
   "sources": [
     {
       "source": "finextra-crypto",
-      "status": "error",
-      "message": "HTTP 403"
+      "status": "ok",
+      "feedItems": 46,
+      "relevantItems": 19
     },
     {
       "source": "finextra-markets",
-      "status": "error",
-      "message": "HTTP 403"
+      "status": "ok",
+      "feedItems": 43,
+      "relevantItems": 6
     },
     {
       "source": "finextra-payments",
-      "status": "error",
-      "message": "HTTP 403"
+      "status": "ok",
+      "feedItems": 49,
+      "relevantItems": 6
     },
     {
       "source": "finextra-regulation",
-      "status": "error",
-      "message": "HTTP 403"
+      "status": "ok",
+      "feedItems": 51,
+      "relevantItems": 6
     },
     {
       "source": "finextra-wholesale",
-      "status": "error",
-      "message": "HTTP 403"
+      "status": "ok",
+      "feedItems": 47,
+      "relevantItems": 2
     },
     {
       "source": "global-custodian-feed",
