@@ -993,18 +993,6 @@ window.REGWATCH_DATA = {
         "Digital money & settlement assets"
       ],
       "collectionMode": "auto"
-    },
-    {
-      "id": "markets-media-feed-hong-kong-launches-cmu-digital-asset-platform-2026-11-25",
-      "title": "Hong Kong Launches CMU Digital Asset Platform",
-      "source": "Markets Media",
-      "url": "https://www.marketsmedia.com/hong-kong-launches-cmu-digital-asset-platform",
-      "publishedAt": "2026-11-25T13:53:27.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
     }
   ],
   "monthlyReviews": [
