@@ -969,18 +969,6 @@ window.REGWATCH_DATA = {
         "Digital money & settlement assets"
       ],
       "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-nbx-partners-visa-for-stablecoin-linked-card-2026-11-26",
-      "title": "NBX partners Visa for stablecoin-linked card",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111795/nbx-partners-visa-for-stablecoin-linked-card",
-      "publishedAt": "2026-11-26T13:11:00.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
     }
   ],
   "monthlyReviews": [
