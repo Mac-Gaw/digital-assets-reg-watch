@@ -957,18 +957,6 @@ window.REGWATCH_DATA = {
         "Tokenisation"
       ],
       "collectionMode": "auto"
-    },
-    {
-      "id": "markets-media-feed-eba-examines-use-of-stablecoins-in-defi-2026-11-27",
-      "title": "EBA Examines Use Of Stablecoins in DeFi",
-      "source": "Markets Media",
-      "url": "https://www.marketsmedia.com/eba-examines-use-of-stablecoins-in-defi",
-      "publishedAt": "2026-11-27T07:42:48.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
     }
   ],
   "monthlyReviews": [
