@@ -885,18 +885,6 @@ window.REGWATCH_DATA = {
         "Digital money & settlement assets"
       ],
       "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-regulation-bitcoin-fell-23-in-november-stablecoin-payments-didn-t-flinch-2026-12-01",
-      "title": "Bitcoin Fell 23% in November. Stablecoin Payments Didn't Flinch.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33629/bitcoin-fell-23-in-november-stablecoin-payments-didnt-flinch",
-      "publishedAt": "2026-12-01T10:09:51.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
     }
   ],
   "monthlyReviews": [
