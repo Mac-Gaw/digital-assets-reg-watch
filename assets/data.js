@@ -787,55 +787,6 @@ window.REGWATCH_DATA = {
         "Tokenisation"
       ],
       "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-markets-hkex-completes-tokenised-carbon-credit-pilot-2026-12-02",
-      "title": "HKEX completes tokenised carbon credit pilot",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111839/hkex-completes-tokenised-carbon-credit-pilot",
-      "publishedAt": "2026-12-02T15:39:00.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-markets-sharegain-and-digital-asset-partner-to-advance-securities-lending-in-tokenised-markets-2026-12-02",
-      "title": "Sharegain and Digital Asset partner to advance securities lending in tokenised markets",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111832/sharegain-and-digital-asset-partner-to-advance-securities-lending-in-tokenised-markets",
-      "publishedAt": "2026-12-02T13:29:00.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation",
-        "Institutional adoption"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "securities-finance-times-sharegain-partners-with-digital-asset-on-securities-lending-2026-12-02",
-      "title": "Sharegain partners with Digital Asset on securities lending",
-      "source": "Securities Finance Times",
-      "url": "https://www.securitiesfinancetimes.com/securitieslendingnews/industryarticle.php?article_id=229190",
-      "publishedAt": "2026-12-02T09:50:30.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "markets-media-feed-mfa-urges-sec-to-protect-markets-as-tokenized-trading-grows-2026-12-02",
-      "title": "MFA Urges SEC to Protect Markets as Tokenized Trading Grows",
-      "source": "Markets Media",
-      "url": "https://www.marketsmedia.com/mfa-urges-sec-to-protect-markets-as-tokenized-trading-develops",
-      "publishedAt": "2026-12-02T08:43:23.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
     }
   ],
   "monthlyReviews": [
