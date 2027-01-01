@@ -836,19 +836,6 @@ window.REGWATCH_DATA = {
         "Tokenisation"
       ],
       "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-europe-s-next-central-banker-prefers-tokenised-deposits-is-europe-out-of-step-on-stablecoins-2026-12-02",
-      "title": "Europe's Next Central Banker Prefers Tokenised Deposits. Is Europe Out of Step on Stablecoins?",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33636/europes-next-central-banker-prefers-tokenised-deposits-is-europe-out-of-step-on-stablecoins",
-      "publishedAt": "2026-12-02T07:29:01.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation",
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
     }
   ],
   "monthlyReviews": [
