@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2027-01-02T03:26:21.118Z",
+  "scannedAt": "2027-01-02T11:25:28.762Z",
   "newItems": 12,
-  "prunedStoredItems": 12,
+  "prunedStoredItems": 14,
   "sources": [
     {
       "source": "finextra-crypto",

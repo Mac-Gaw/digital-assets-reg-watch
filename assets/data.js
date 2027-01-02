@@ -763,30 +763,6 @@ window.REGWATCH_DATA = {
         "Tokenisation"
       ],
       "collectionMode": "auto"
-    },
-    {
-      "id": "markets-media-feed-finra-approves-alpaca-to-custody-clear-digital-assets-2026-12-03",
-      "title": "FINRA Approves Alpaca to Custody, Clear Digital Assets",
-      "source": "Markets Media",
-      "url": "https://www.marketsmedia.com/alpaca-secures-finra-approval-to-custody-clear-digital-assets",
-      "publishedAt": "2026-12-03T08:13:03.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "markets-media-feed-hkex-completes-tokenised-carbon-credit-pilot-2026-12-03",
-      "title": "HKEX Completes Tokenised Carbon Credit Pilot",
-      "source": "Markets Media",
-      "url": "https://www.marketsmedia.com/hkex-completes-tokenised-carbon-credit-pilot",
-      "publishedAt": "2026-12-03T08:01:03.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
     }
   ],
   "monthlyReviews": [
