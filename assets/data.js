@@ -715,54 +715,6 @@ window.REGWATCH_DATA = {
         "Digital assets"
       ],
       "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-stripe-launches-managed-stablecoin-card-programme-2026-12-03",
-      "title": "Stripe launches managed stablecoin card programme",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48851/stripe-launches-managed-stablecoin-card-programme",
-      "publishedAt": "2026-12-03T15:25:00.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-triple-a-and-openpayd-connect-stablecoin-payments-with-local-currency-rails-across-uk-and-europe-2026-12-03",
-      "title": "Triple-A and OpenPayd connect stablecoin payments with local currency rails across UK and Europe",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111850/triple-a-and-openpayd-connect-stablecoin-payments-with-local-currency-rails-across-uk-and-europe",
-      "publishedAt": "2026-12-03T13:43:00.000Z",
-      "category": "Digital money & settlement assets",
-      "topics": [
-        "Digital money & settlement assets"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "finextra-crypto-tatra-banka-picks-tangany-for-crypto-custody-2026-12-03",
-      "title": "Tatra banka picks Tangany for crypto custody",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111848/tatra-banka-picks-tangany-for-crypto-custody",
-      "publishedAt": "2026-12-03T13:40:00.000Z",
-      "category": "Custody",
-      "topics": [
-        "Custody"
-      ],
-      "collectionMode": "auto"
-    },
-    {
-      "id": "markets-media-feed-shift-to-tokenized-treasury-trading-in-years-not-decades-2026-12-03",
-      "title": "Shift to Tokenized Treasury Trading in Years, Not Decades",
-      "source": "Markets Media",
-      "url": "https://www.marketsmedia.com/shift-to-tokenized-treasury-trading-to-take-years-rather-than-decades",
-      "publishedAt": "2026-12-03T12:00:10.000Z",
-      "category": "Tokenisation",
-      "topics": [
-        "Tokenisation"
-      ],
-      "collectionMode": "auto"
     }
   ],
   "monthlyReviews": [
